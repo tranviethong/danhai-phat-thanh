@@ -1,7 +1,7 @@
 # Chương trình phát thanh xã Đan Hải
 
-Tệp tiếng cho trang nghe https://chuyendoiso.danhai.id.vn/phat-thanh, do công cụ tự đưa lên, xếp theo tháng trong thư mục [chuong-trinh](chuong-trinh).
-**Không thêm, đổi tên hay xóa tệp ở đây**: làm ở trang quản trị, tab Phát thanh, trang này tự cập nhật.
+Tệp tiếng cho trang nghe https://chuyendoiso.danhai.id.vn/phat-thanh, xếp theo tháng trong thư mục [chuong-trinh](chuong-trinh).
+**Không thêm, đổi tên hay xóa tệp ở đây**: làm ở trang quản trị, tab Phát thanh, kho này tự cập nhật.
 
 | Ngày | Chương trình | Thời lượng | Tệp |
 |---|---|---|---|
